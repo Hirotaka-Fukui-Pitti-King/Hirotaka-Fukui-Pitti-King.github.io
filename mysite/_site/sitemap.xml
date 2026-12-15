@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://fukui-hirotaka.com/research.html</loc>
-    <lastmod>2026-09-29T02:10:01.117Z</lastmod>
+    <lastmod>2026-12-15T12:56:39.082Z</lastmod>
   </url>
   <url>
     <loc>https://fukui-hirotaka.com/research/sunny-scorpion.html</loc>
@@ -29,32 +29,68 @@
     <lastmod>2026-05-17T04:24:04.624Z</lastmod>
   </url>
   <url>
-    <loc>https://fukui-hirotaka.com/Intro.html</loc>
-    <lastmod>2026-08-10T10:33:53.517Z</lastmod>
+    <loc>https://fukui-hirotaka.com/notes/one-page-top5.html</loc>
+    <lastmod>2026-12-06T10:10:57.231Z</lastmod>
   </url>
   <url>
-    <loc>https://fukui-hirotaka.com/gospel.html</loc>
-    <lastmod>2026-02-02T12:54:24.090Z</lastmod>
+    <loc>https://fukui-hirotaka.com/notes/Julia/Caballero-Farhi-Gourinchas-2008-GI/REPLICATION_AUDIT_UPDATED.html</loc>
+    <lastmod>2026-11-12T05:26:36.932Z</lastmod>
   </url>
   <url>
-    <loc>https://fukui-hirotaka.com/cv.html</loc>
-    <lastmod>2026-09-29T02:11:19.193Z</lastmod>
+    <loc>https://fukui-hirotaka.com/notes/Julia/Baqaee-Farhi-2019-APF/output_krusell_data_audit/BF2019_reproducibility_audit.html</loc>
+    <lastmod>2026-11-12T06:19:06.457Z</lastmod>
   </url>
   <url>
-    <loc>https://fukui-hirotaka.com/auto_diff_DSGE.html</loc>
-    <lastmod>2026-03-27T11:49:08.555Z</lastmod>
+    <loc>https://fukui-hirotaka.com/notes/Farhi-Olivi-Werning-2022-PT.html</loc>
+    <lastmod>2026-11-16T07:57:39.409Z</lastmod>
   </url>
   <url>
-    <loc>https://fukui-hirotaka.com/DoD.html</loc>
-    <lastmod>2026-08-09T13:05:20.557Z</lastmod>
+    <loc>https://fukui-hirotaka.com/notes/Baqaee-Farhi-2019-APF.html</loc>
+    <lastmod>2026-11-12T06:34:02.980Z</lastmod>
+  </url>
+  <url>
+    <loc>https://fukui-hirotaka.com/Macro_reading.html</loc>
+    <lastmod>2026-09-29T03:11:14.013Z</lastmod>
   </url>
   <url>
     <loc>https://fukui-hirotaka.com/index.html</loc>
     <lastmod>2026-09-29T02:08:07.653Z</lastmod>
   </url>
   <url>
-    <loc>https://fukui-hirotaka.com/Macro_reading.html</loc>
-    <lastmod>2026-09-29T03:11:14.013Z</lastmod>
+    <loc>https://fukui-hirotaka.com/DoD.html</loc>
+    <lastmod>2026-08-09T13:05:20.557Z</lastmod>
+  </url>
+  <url>
+    <loc>https://fukui-hirotaka.com/auto_diff_DSGE.html</loc>
+    <lastmod>2026-03-27T11:49:08.555Z</lastmod>
+  </url>
+  <url>
+    <loc>https://fukui-hirotaka.com/cv.html</loc>
+    <lastmod>2026-09-29T02:11:19.193Z</lastmod>
+  </url>
+  <url>
+    <loc>https://fukui-hirotaka.com/gospel.html</loc>
+    <lastmod>2026-02-02T12:54:24.090Z</lastmod>
+  </url>
+  <url>
+    <loc>https://fukui-hirotaka.com/Intro.html</loc>
+    <lastmod>2026-08-10T10:33:53.517Z</lastmod>
+  </url>
+  <url>
+    <loc>https://fukui-hirotaka.com/notes/Caballero-Farhi-Gourinchas-2008-GI.html</loc>
+    <lastmod>2026-11-12T02:35:50.982Z</lastmod>
+  </url>
+  <url>
+    <loc>https://fukui-hirotaka.com/notes/Julia/Baqaee-Farhi-2019-APF/BF2019_reproducibility_audit.html</loc>
+    <lastmod>2026-11-12T05:49:07.024Z</lastmod>
+  </url>
+  <url>
+    <loc>https://fukui-hirotaka.com/notes/Julia/Caballero-Farhi-Gourinchas-2008-GI/REPLICATION_AUDIT.html</loc>
+    <lastmod>2026-11-12T06:13:29.152Z</lastmod>
+  </url>
+  <url>
+    <loc>https://fukui-hirotaka.com/notes/Mian-Straub-Sufi-2025-GT.html</loc>
+    <lastmod>2026-11-19T06:08:29.988Z</lastmod>
   </url>
   <url>
     <loc>https://fukui-hirotaka.com/notes.html</loc>
@@ -83,33 +119,5 @@
   <url>
     <loc>https://fukui-hirotaka.com/research/xenolithic-xoloitzcuintle.html</loc>
     <lastmod>2026-01-15T15:30:31.595Z</lastmod>
-  </url>
-  <url>
-    <loc>https://fukui-hirotaka.com/notes/Baqaee-Farhi-2019-APF.html</loc>
-    <lastmod>2026-11-12T06:34:02.980Z</lastmod>
-  </url>
-  <url>
-    <loc>https://fukui-hirotaka.com/notes/Farhi-Olivi-Werning-2022-PT.html</loc>
-    <lastmod>2026-11-16T01:12:24.867Z</lastmod>
-  </url>
-  <url>
-    <loc>https://fukui-hirotaka.com/notes/Julia/Caballero-Farhi-Gourinchas-2008-GI/REPLICATION_AUDIT.html</loc>
-    <lastmod>2026-11-12T06:13:29.152Z</lastmod>
-  </url>
-  <url>
-    <loc>https://fukui-hirotaka.com/notes/Julia/Baqaee-Farhi-2019-APF/BF2019_reproducibility_audit.html</loc>
-    <lastmod>2026-11-12T05:49:07.024Z</lastmod>
-  </url>
-  <url>
-    <loc>https://fukui-hirotaka.com/notes/Caballero-Farhi-Gourinchas-2008-GI.html</loc>
-    <lastmod>2026-11-12T02:35:50.982Z</lastmod>
-  </url>
-  <url>
-    <loc>https://fukui-hirotaka.com/notes/Julia/Baqaee-Farhi-2019-APF/output_krusell_data_audit/BF2019_reproducibility_audit.html</loc>
-    <lastmod>2026-11-12T06:19:06.457Z</lastmod>
-  </url>
-  <url>
-    <loc>https://fukui-hirotaka.com/notes/Julia/Caballero-Farhi-Gourinchas-2008-GI/REPLICATION_AUDIT_UPDATED.html</loc>
-    <lastmod>2026-11-12T05:26:36.932Z</lastmod>
   </url>
 </urlset>

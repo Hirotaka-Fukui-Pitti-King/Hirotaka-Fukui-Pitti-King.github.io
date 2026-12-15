@@ -1,0 +1,15 @@
+---
+title: "One-Page"
+subtitle: ""
+description: ""
+date: today
+categories:
+  - fun
+---
+
+Cook, P. J. (1972). A “One Line” Proof of the Slutsky Equation. The American Economic Review, 62(1/2), 139–139. http://www.jstor.org/stable/1821480
+
+Goldberger, A. S. (1970). Unbiased Prediction by Recursive Least Squares. Econometrica, 38(2), 367–367. https://doi.org/10.2307/1913019
+
+Rea, J. D. (1978). Indeterminacy of the Chow Test when the Number of Observations Is Insufficient. Econometrica, 46(1), 229–229. https://doi.org/10.2307/1913660
+

@@ -8,15 +8,13 @@ format:
     toc-location: left                                 
 ---
 
-# Research Agenda
-
 ## Sub-Saharan Africa
 
-- [**On the Sources of Macroeconomic Fluctuations in Sub-Saharan African Countries**](research/lively-llama.qmd) 
+- **Is the Cycle the Trend in Sub-Saharan Africa? Evidence from Bayesian Small-Open-Economy Models**
 
-- **Stylized Facts and Comparative Evidence of Business Cycles in Sub-Saharan Africa**
+- **Macroeconomic Fluctuations in Sub-Saharan Africa: Stylized Facts and Research Directions**
 
-- **Investment Specific Technology Shocks and Real Business Cycles in Sub-Saharan African Economies**
+- **Food Import Dependence and the Transmission of International Food-Price Shocks in Sub-Saharan Africa**
 
 - **Import Price Shocks and High Volatility in Consumption of Sub-Saharan African Countries: Role of Food Import Dependence**
 
@@ -62,3 +60,10 @@ format:
 
 -->
 
+## Stuff and Things
+
+***Work in Progress***
+
+- Direct and Indirect Effects of Permanent and Transitory Monetary Policy Shocks in RANK
+   
+- Financial Liberalization and Optimal Fiscal Policy with Heterogeneous Households

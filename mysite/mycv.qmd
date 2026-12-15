@@ -3,8 +3,8 @@ title: "Hirotaka Fukui"
 author:
   firstname: Hirotaka
   lastname: Fukui
-  address: "3-2-2 Wakaba, Mihama-ku, Chiba-shi, Chiba, 261-8545, Japan"
-  position: "Research Fellow at Institute of Developing Economies. International Macroeconomics, Monetary Economics, and Macro-Finance."
+  address: "1-1 Kadota, Yawata, Ikki-machi, Aizuwakamatsu-shi, Fukushima 965-8570, Japan"
+  position: "Lecturer at University of Aizu Junior College Division. International Macroeconomics, Monetary Economics, and Macro-Finance."
   contacts:
     - icon: fa envelope
       text: 227e127e@gsuite.kobe-u.ac.jp
