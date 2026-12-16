@@ -12,7 +12,7 @@ format:
 
 - **Is the Cycle the Trend in Sub-Saharan Africa? Evidence from Bayesian Small-Open-Economy Models**
 
-- **Macroeconomic Fluctuations in Sub-Saharan Africa: Stylized Facts and Research Directions**
+- [**Macroeconomic Fluctuations in Sub-Saharan Africa: Stylized Facts and Research Directions**](pdf/macroeconomic-fluctuations-in-ssa.pdf)
 
 - **Food Import Dependence and the Transmission of International Food-Price Shocks in Sub-Saharan Africa**
 
