@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://fukui-hirotaka.com/research.html</loc>
-    <lastmod>2026-12-16T02:54:03.080Z</lastmod>
+    <lastmod>2026-12-16T17:59:26.648Z</lastmod>
   </url>
   <url>
     <loc>https://fukui-hirotaka.com/research/sunny-scorpion.html</loc>
@@ -45,36 +45,40 @@
     <lastmod>2026-11-16T07:57:39.409Z</lastmod>
   </url>
   <url>
-    <loc>https://fukui-hirotaka.com/notes/Baqaee-Farhi-2019-APF.html</loc>
-    <lastmod>2026-11-12T06:34:02.980Z</lastmod>
+    <loc>https://fukui-hirotaka.com/notes/Brunnermeier-Sannikov-2014-MFS.html</loc>
+    <lastmod>2026-12-16T04:12:46.295Z</lastmod>
   </url>
   <url>
-    <loc>https://fukui-hirotaka.com/Macro_reading.html</loc>
-    <lastmod>2026-09-29T03:11:14.013Z</lastmod>
-  </url>
-  <url>
-    <loc>https://fukui-hirotaka.com/index.html</loc>
-    <lastmod>2026-09-29T02:08:07.653Z</lastmod>
-  </url>
-  <url>
-    <loc>https://fukui-hirotaka.com/DoD.html</loc>
-    <lastmod>2026-08-09T13:05:20.557Z</lastmod>
-  </url>
-  <url>
-    <loc>https://fukui-hirotaka.com/auto_diff_DSGE.html</loc>
-    <lastmod>2026-03-27T11:49:08.555Z</lastmod>
-  </url>
-  <url>
-    <loc>https://fukui-hirotaka.com/cv.html</loc>
-    <lastmod>2026-09-29T02:11:19.193Z</lastmod>
+    <loc>https://fukui-hirotaka.com/Intro.html</loc>
+    <lastmod>2026-08-10T10:33:53.517Z</lastmod>
   </url>
   <url>
     <loc>https://fukui-hirotaka.com/gospel.html</loc>
     <lastmod>2026-02-02T12:54:24.090Z</lastmod>
   </url>
   <url>
-    <loc>https://fukui-hirotaka.com/Intro.html</loc>
-    <lastmod>2026-08-10T10:33:53.517Z</lastmod>
+    <loc>https://fukui-hirotaka.com/cv.html</loc>
+    <lastmod>2026-09-29T02:11:19.193Z</lastmod>
+  </url>
+  <url>
+    <loc>https://fukui-hirotaka.com/auto_diff_DSGE.html</loc>
+    <lastmod>2026-03-27T11:49:08.555Z</lastmod>
+  </url>
+  <url>
+    <loc>https://fukui-hirotaka.com/DoD.html</loc>
+    <lastmod>2026-08-09T13:05:20.557Z</lastmod>
+  </url>
+  <url>
+    <loc>https://fukui-hirotaka.com/index.html</loc>
+    <lastmod>2026-09-29T02:08:07.653Z</lastmod>
+  </url>
+  <url>
+    <loc>https://fukui-hirotaka.com/Macro_reading.html</loc>
+    <lastmod>2026-09-29T03:11:14.013Z</lastmod>
+  </url>
+  <url>
+    <loc>https://fukui-hirotaka.com/notes/Baqaee-Farhi-2019-APF.html</loc>
+    <lastmod>2026-11-12T06:34:02.980Z</lastmod>
   </url>
   <url>
     <loc>https://fukui-hirotaka.com/notes/Caballero-Farhi-Gourinchas-2008-GI.html</loc>
