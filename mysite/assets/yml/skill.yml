@@ -1,9 +1,9 @@
-lang:
-  title: Languages
-  description: Japanese (native), English (fluent), French (basic), Korean (basic)
 programming:
-  title: Programming Languages
-  description: Matlab, Python, R, Julia, C, Fortran, and Stata
-markup:
-  title: Markup Languages
-  description: Typst, Quarto, LaTeX
+  title: Programming
+  details:
+    - 'Proficient in: Matlab, Python, R, and Julia'
+    - 'Familiar with: C, Fortran, and Stata'
+
+languages:
+  title: Languages
+  description: Japanese, English, and French.

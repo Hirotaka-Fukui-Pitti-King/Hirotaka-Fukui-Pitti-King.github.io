@@ -1,0 +1,21 @@
+macroeconomist_training:
+  title: 19th Macroeconomist Training Program
+  description: the IMF Regional Office for Asia and the Pacific in cooperation with JICA
+  date: Jan. 10–12, 2024
+
+hpc_summer_school:
+  title: KOBE HPC Summer School
+  description: Kobe University, University of Hyogo, and RIKEN Center for Computational Science, R-CCS
+  date: Sept. 18–22, 2023
+
+macrofinance_summer_school:
+  title: 2025 Macrofinance Online Summer School
+  description: Princeton University, Bendheim Center for Finance
+  date: June 3 to July 7, 2025
+  details:
+    - Awardee selected based on performance (and selected to attend the Princeton Initiative).
+
+princeton_initiative:
+  title: Princeton Initiative: Macro, Money and Finance Conference 2025
+  description: Princeton University, Bendheim Center for Finance
+  date: Sept. 5–7, 2025

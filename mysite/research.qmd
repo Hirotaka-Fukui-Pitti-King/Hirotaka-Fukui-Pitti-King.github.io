@@ -10,13 +10,15 @@ format:
 
 ## Sub-Saharan Africa
 
-- **Is the Cycle the Trend in Sub-Saharan Africa? Evidence from Bayesian Small-Open-Economy Models**
+- [**Is the Cycle the Trend in Sub-Saharan Africa? Evidence from Bayesian Small-Open-Economy Models**](https://dx.doi.org/10.2139/ssrn.7817638)
 
 - [**Macroeconomic Fluctuations in Sub-Saharan Africa: Stylized Facts and Research Directions**](pdf/macroeconomic-fluctuations-in-ssa.pdf)
 
-- **Food Import Dependence and the Transmission of International Food-Price Shocks in Sub-Saharan Africa**
+- [**Food Import Dependence and the Transmission of International Food-price Shocks in Sub-Saharan Africa**](https://dx.doi.org/10.2139/ssrn.7819218)
 
-- **Import Price Shocks and High Volatility in Consumption of Sub-Saharan African Countries: Role of Food Import Dependence**
+- **Investment Specific Technology Shocks and Real Business Cycles in Sub-Saharan African Economies**
+
+- **Aggregate Fluctuations in Sub-Saharan African Economies: The Role of Informality**
 
 <!--
 

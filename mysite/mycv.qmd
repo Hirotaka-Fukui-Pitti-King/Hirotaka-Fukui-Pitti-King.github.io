@@ -3,8 +3,8 @@ title: "Hirotaka Fukui"
 author:
   firstname: Hirotaka
   lastname: Fukui
-  address: "1-1 Kadota, Yawata, Ikki-machi, Aizuwakamatsu-shi, Fukushima 965-8570, Japan"
-  position: "Lecturer at University of Aizu Junior College Division. International Macroeconomics, Monetary Economics, and Macro-Finance."
+  address: ""
+  position: "Ph.D. Student in Economics. International Macroeconomics, Monetary Economics, and Macro-Finance."
   contacts:
     - icon: fa envelope
       text: 227e127e@gsuite.kobe-u.ac.jp
@@ -37,11 +37,13 @@ brand:
         style: [normal, italic]
     base: Source Sans 3
   color:
-    primary: "#00081A"
-    link: "#3E1E00"
+    primary: "#702F40"
+    link: "#4C1E2C"
   defaults: 
     awesomecv-typst:
       font-header: Roboto
+date: today
+date-format: "MMMM D, YYYY"
 ---
 
 ## Current Position
@@ -52,18 +54,42 @@ brand:
 
 {{< yaml assets/yml/education.yml >}}
 
-**Summer Schools**
+### Other Activities
 
+{{< yaml assets/yml/activities.yml >}}
 
+## Working Papers
 
-## Publications
+{{< yaml assets/yml/working_papers.yml >}}
 
-{{< yaml assets/yml/publication.yml >}}
+### Work in Progress
 
-## FELLOWSHIPS AND RESEARCH GRANTS
+{{< yaml assets/yml/work_in_progress.yml >}}
+
+## Teaching Experience
+
+### Teaching Assistant (Kobe University)
+
+{{< yaml assets/yml/teaching.yml >}}
+
+## Fellowships, Honors, and Awards
 
 {{< yaml assets/yml/fellowship.yml >}}
+
+## Seminars and Presentations
+
+*An asterisk denotes a scheduled presentation.*
+
+{{< yaml assets/yml/presentations.yml >}}
+
+## Professional Memberships
+
+{{< yaml assets/yml/memberships.yml >}}
 
 ## Skills
 
 {{< yaml assets/yml/skill.yml >}}
+
+## Service
+
+{{< yaml assets/yml/service.yml >}}

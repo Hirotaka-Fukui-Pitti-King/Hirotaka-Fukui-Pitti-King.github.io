@@ -1,0 +1,34 @@
+econometrics:
+  title: 1E332 Econometrics
+  description: Prof. Yoichi Matsubayashi; Undergraduate
+  date: Spring 2024, 2025
+
+intermediate_macroeconomics:
+  title: 2E310 Intermediate Macroeconomics
+  description: Prof. Tetsugen Haruyama and Prof. Agata Wierzbowska; Undergraduate
+  date: Spring 2025
+
+economic_statistics:
+  title: 3E329 Economic statistics
+  description: Prof. Yoichi Matsubayashi; Undergraduate
+  date: Fall 2024, 2025
+
+programming_and_economic_analysis:
+  title: 3E368 Programming & Economic Analysis
+  description: Prof. Tetsugen Haruyama; Undergraduate
+  date: Fall 2024
+
+advanced_macroeconomics_1_2024:
+  title: 3E600 Advanced Macroeconomics I
+  description: Prof. Tetsugen Haruyama; Ph.D.
+  date: 3Q 2024
+
+advanced_macroeconomics_1_2025:
+  title: 3E601 Advanced Macroeconomics I
+  description: Prof. Kazuharu Yanagimoto; Ph.D.
+  date: 4Q 2025
+
+advanced_macroeconomics_4:
+  title: 3E609 Advanced Macroeconomics IV
+  description: Prof. Kazuharu Yanagimoto; Ph.D.
+  date: Fall 2025

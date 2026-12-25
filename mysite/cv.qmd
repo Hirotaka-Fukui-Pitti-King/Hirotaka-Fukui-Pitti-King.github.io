@@ -6,7 +6,7 @@ author:
 date-modified: last-modified
 ---
 
-[**PDF is here**](pdf/academic_cv.pdf)
+[Download CV (PDF)](mycv.pdf){target="_blank"}
 
 # Hirotaka Fukui  
 Ph.D. Student in Economics, Kobe University  
@@ -25,7 +25,19 @@ B.A. in Language and Area Studies (Africa), Tokyo University of Foreign Studies,
 
 ## Working Papers
 
-- [**On the Sources of Macroeconomic Fluctuations in Sub-Saharan African Countries**]() .
+- [**Is the Cycle the Trend in Sub-Saharan Africa? Evidence from Bayesian Small-Open-Economy Models**](https://dx.doi.org/10.2139/ssrn.7817638)
+
+- [**Macroeconomic Fluctuations in Sub-Saharan Africa: Stylized Facts and Research Directions**](pdf/macroeconomic-fluctuations-in-ssa.pdf)
+
+- [**Food Import Dependence and the Transmission of International Food-price Shocks in Sub-Saharan Africa**](https://dx.doi.org/10.2139/ssrn.7819218)
+
+- **Investment Specific Technology Shocks and Real Business Cycles in Sub-Saharan African Economies**
+
+- **Aggregate Fluctuations in Sub-Saharan African Economies: The Role of Informality**
+
+- [Direct and Indirect Effects of Permanent and Transitory Monetary Policy Shocks in RANK](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7792059)
+   
+- Financial Liberalization and Optimal Fiscal Policy with Heterogeneous Households
   
 ## Teaching Experience
 
